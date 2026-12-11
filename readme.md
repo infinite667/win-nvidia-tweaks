@@ -1,5 +1,7 @@
 # Nvidia Peak Performance Profile
 
+> An NVIDIA Profile Inspector profile for a performance-focused driver configuration.
+
 This repository contains an **NVIDIA Profile Inspector** profile designed to help your GPU stay in **high-performance mode** more consistently.
 
 The goal is simple:  
