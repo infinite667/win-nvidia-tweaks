@@ -1,4 +1,4 @@
-# Nvidia Peak Performance Profile
+<h1 align="center">Nvidia Peak Performance Profile</h1>
 
 <div align="center">
 
