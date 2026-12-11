@@ -18,7 +18,9 @@
 - [How to use](#how-to-use)
 - [Recommended](#recommended)
 - [Notes](#notes)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -31,7 +33,6 @@ The goal is simple:
 
 **File included:**  
 - `Nvidia-Peak-Performance.nip`
-
 
 ## What this does
 
@@ -73,6 +74,8 @@ That’s it.
 
 Built for users who want **maximum performance with minimal hassle**.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
