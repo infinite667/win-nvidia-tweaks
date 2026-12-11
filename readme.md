@@ -1,5 +1,27 @@
 # Nvidia Peak Performance Profile
 
+<div align="center">
+
+![Format: NVIDIA Profile](https://img.shields.io/badge/Format-NVIDIA%20Profile-6B7280?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: GPU Driver Profile](https://img.shields.io/badge/Project-GPU%20Driver%20Profile-5B6CFF?style=flat-square)
+
+*An NVIDIA Profile Inspector profile for a performance-focused driver configuration.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [What this does](#what-this-does)
+- [How to use](#how-to-use)
+- [Recommended](#recommended)
+- [Notes](#notes)
+- [Maintainer](#maintainer)
+
+---
+
 > An NVIDIA Profile Inspector profile for a performance-focused driver configuration.
 
 This repository contains an **NVIDIA Profile Inspector** profile designed to help your GPU stay in **high-performance mode** more consistently.
@@ -10,7 +32,6 @@ The goal is simple:
 **File included:**  
 - `Nvidia-Peak-Performance.nip`
 
----
 
 ## What this does
 
@@ -52,3 +73,6 @@ That’s it.
 
 Built for users who want **maximum performance with minimal hassle**.
 
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
